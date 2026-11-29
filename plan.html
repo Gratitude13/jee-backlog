@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your recovery plan – Backlog Sheet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="track"></div>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Your recovery plan</h1>
+      <p class="lede">Highest-weightage and least-studied chapters come first. Change your daily hours and the days update.</p>
+    </div>
+    <div class="noprint"><a class="btn" href="index.html">Edit sheet</a> <button class="btn" id="print" type="button">Print or save as PDF</button></div>
+  </header>
+  <div class="ctl noprint"><label for="hpd">Study hours per day</label><input id="hpd" type="number" min="1" max="14" value="4"></div>
+  <div id="out"></div>
+  <p class="foot">“Recommended” and “Revision” videos are hand-picked. Other video and previous-year-question links open a YouTube search for that chapter.</p>
+</div>
+<script src="app.js"></script>
+<script>initPlan()</script>
+<script data-goatcounter="https://gratitude13.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
