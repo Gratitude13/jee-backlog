@@ -46,13 +46,13 @@ li.item .t span:first-child{flex:1}
 .links{display:flex;flex-wrap:wrap;gap:6px}
 .links a{font-size:.82rem;color:var(--pen);border:1px solid var(--line);border-radius:6px;padding:3px 9px;text-decoration:none}
 .links a:hover{border-color:var(--pen)}
+.links a.pick{background:var(--pen);color:var(--bg);border-color:var(--pen);font-weight:600}
 .books{margin-top:16px;font-size:.88rem;color:var(--mute)}
 .books b{color:var(--ink)}
 .foot{margin-top:26px;font-size:.8rem;color:var(--mute);max-width:70ch}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
-  
 <body>
 <div class="wrap">
   <h1>Fill the sheet.<br>Get your backlog plan.</h1>
@@ -69,28 +69,30 @@ li.item .t span:first-child{flex:1}
       <div id="out"></div>
     </section>
   </div>
-  <p class="foot">Weightage labels are approximate, based on past JEE Main trends. Video and PYQ links open a YouTube search for that chapter and teacher, so they always load. Check the first result against your own level.</p>
+  <p class="foot">Weightage labels are approximate, based on past JEE Main trends. Videos labelled “Recommended” or “Revision” are hand-picked. Other video and PYQ links open a YouTube search for that chapter, so they always load.</p>
 </div>
 <script>
 var D={
-Physics:{t:["Alakh Pandey","Vedantu JEE"],books:"HC Verma for concepts, then DC Pandey for problems.",c:"Units & Measurements|L|3;Kinematics|H|8;Laws of Motion|H|8;Work, Energy & Power|H|6;Rotational Motion|H|10;Gravitation|M|5;Properties of Solids & Fluids|M|7;Thermodynamics|H|7;Kinetic Theory|L|3;Oscillations & Waves|M|8;Electrostatics|H|9;Current Electricity|H|8;Magnetism|H|9;EMI & AC|H|8;Ray Optics|H|7;Wave Optics|M|5;Dual Nature of Matter|M|4;Atoms & Nuclei|M|5;Semiconductors|M|4"},
-Chemistry:{t:["Vedantu JEE","Physics Wallah"],books:"NCERT line by line first. Then N Awasthi (physical), MS Chouhan (organic), VK Jaiswal (inorganic).",c:"Mole Concept|H|6;Atomic Structure|H|6;Chemical Bonding|H|8;Periodic Table|M|4;States of Matter|L|3;Chemical Thermodynamics|H|6;Chemical Equilibrium|H|7;Ionic Equilibrium|H|8;Redox Reactions|M|4;Electrochemistry|H|7;Chemical Kinetics|M|5;Solutions|M|5;Coordination Compounds|H|7;d & f Block|M|4;p-Block Elements|M|7;GOC|H|9;Hydrocarbons|M|7;Haloalkanes & Haloarenes|H|6;Alcohols, Phenols & Ethers|M|6;Aldehydes, Ketones & Acids|H|8;Amines|M|4;Biomolecules & Polymers|L|3"},
-Maths:{t:["Mohit Tyagi","MathonGo"],books:"Cengage (G Tewani) series or Arihant for practice; solve every PYQ of the chapter.",c:"Sets, Relations & Functions|M|5;Complex Numbers|H|7;Quadratic Equations|H|6;Sequences & Series|H|6;Permutations & Combinations|H|6;Binomial Theorem|M|5;Matrices & Determinants|H|8;Trigonometry|M|7;Straight Lines|H|6;Circles|H|6;Conic Sections|H|9;Limits|H|5;Continuity & Differentiability|H|6;Application of Derivatives|H|8;Integrals|H|10;Differential Equations|M|5;Vectors & 3D Geometry|H|9;Probability|H|8;Statistics|L|2"}
+Physics:{t:["Alakh Pandey","Vedantu JEE"],books:"HC Verma for concepts, then DC Pandey for problems.",c:"Units & Measurements|L|3;Kinematics|H|8|nAqPXynLqZw|r;Laws of Motion|H|8|nAqPXynLqZw|r;Work, Energy & Power|H|6|m4T4Lne7Zos|r;Rotational Motion|H|10|WwoNNUG_rFg|r;Gravitation|M|5|rAj2huLVaEk|r;Properties of Solids & Fluids|M|7;Thermodynamics|H|7|iz_kf1jRDRw|r;Kinetic Theory|L|3|XO1tvFhIa0I|r;Oscillations & Waves|M|8;Electrostatics|H|9|3stXbGRMcrk|r;Current Electricity|H|8|gm8FUfjrX18|r;Magnetism|H|9|waBe79yRCYE|r;EMI & AC|H|8|lihju4FBiMY|r;Ray Optics|H|7|yYdFlZd4a00|r;Wave Optics|M|5|LG5nlE8XTeI|r;Dual Nature of Matter|M|4|9VKUnE3mpHk|r;Atoms & Nuclei|M|5|9VKUnE3mpHk|r;Semiconductors|M|4"},
+Chemistry:{t:["Vedantu JEE","Physics Wallah"],books:"NCERT line by line first. Then N Awasthi (physical), MS Chouhan (organic), VK Jaiswal (inorganic).",c:"Mole Concept|H|6|X3BMen-CXlM|r;Atomic Structure|H|6|g40iFCf9oKs|c;Chemical Bonding|H|8|gEOUQ0YOArU|c;Periodic Table|M|4;States of Matter|L|3;Chemical Thermodynamics|H|6|FhSv9MCOVhY|c;Chemical Equilibrium|H|7|177_fLFW-Ms|c;Ionic Equilibrium|H|8|177_fLFW-Ms|c;Redox Reactions|M|4;Electrochemistry|H|7|EHy52QPMdsk|c;Chemical Kinetics|M|5|dv_I0sk9tso|c;Solutions|M|5;Coordination Compounds|H|7|-LkvTVDnWwo|r;d & f Block|M|4|AQagzcRoDkM|c;p-Block Elements|M|7;GOC|H|9|eWaRElkCLvI|c;Isomerism|M|4|c_wsMPCc4HM|c;Hydrocarbons|M|7;Haloalkanes & Haloarenes|H|6|mP1mpjdUxHA|r;Alcohols, Phenols & Ethers|M|6|7Hg5KtFYMhU|c;Aldehydes, Ketones & Acids|H|8|7Hg5KtFYMhU|c;Amines|M|4;Biomolecules & Polymers|L|3"},
+Maths:{t:["Mohit Tyagi","MathonGo"],books:"Cengage (G Tewani) series or Arihant for practice; solve every PYQ of the chapter.",c:"Sets, Relations & Functions|M|5;Complex Numbers|H|7|o8T4ZG08q8g|r;Quadratic Equations|H|6|xfljVBVyjfs|r;Sequences & Series|H|6|zOdUhsMydtM|m;Permutations & Combinations|H|6|VQ3vHpJzcu0|m;Binomial Theorem|M|5|YiY0Z5sQ47U|m;Matrices|H|4|ZtTDs2FZ2Qw|m;Determinants|H|4|hEFge5SsIz0|m;Trigonometry|M|7;Inverse Trigonometric Functions|M|4|II05jy4LZ4I|m;Straight Lines|H|6|t2SBKwbbU70|r;Circles|H|6|h4KQHFp2FYg|r;Conic Sections|H|9|TYOXYHfmnM4|r;Limits|H|5|Fj6dvUj13GE|r;Continuity & Differentiability|H|6|81v0t4OG6Wc|r;Application of Derivatives|H|8|uyjwlKRcrCI|r;Indefinite Integration|H|5|925SY-xvuj8|r;Definite Integration|H|6|ISth4dTVbWY|m;Differential Equations|M|5|Kqmq47WOvdU|m;Vectors|H|4|cS64-wAFDuI|m;3D Geometry|H|5|7v2vYv6Pl7g|m;Probability|H|8|xwBmzrCh4S0|m;Statistics|L|2"}
 };
 var WT={H:3,M:2,L:1},WL={H:"high weightage",M:"medium weightage",L:"low weightage"};
 var subs=Object.keys(D),cur=subs[0],S={};
-subs.forEach(function(s){D[s].list=D[s].c.split(";").map(function(x,i){var p=x.split("|");return{id:s+i,s:s,n:p[0],w:p[1],h:+p[2]}})});
+subs.forEach(function(s){D[s].list=D[s].c.split(";").map(function(x,i){var p=x.split("|");return{id:s+":"+p[0],s:s,n:p[0],w:p[1],h:+p[2],v:p[3]||"",k:p[4]||""}})});
 try{S=JSON.parse(localStorage.getItem("backlog")||"{}")}catch(e){S={}}
 function save(){try{localStorage.setItem("backlog",JSON.stringify(S))}catch(e){}}
 function yt(q){return"https://www.youtube.com/results?search_query="+encodeURIComponent(q)}
+var PL={c:"PLnG6YW15b0oRYD4HYLbBNHKTHhutonnol",m:"PLxyGaR3hEy3gk_Li5kx4pJ7TSOYE2EQPQ"};
+function vurl(c){return c.v?"https://www.youtube.com/watch?v="+c.v+(PL[c.k]?"&list="+PL[c.k]:""):""}
 function esc(t){return t.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function tabs(){var h="";subs.forEach(function(s){var n=D[s].list.filter(function(c){return S[c.id]}).length;
 h+='<button class="tab" role="tab" aria-selected="'+(s===cur)+'" data-s="'+s+'">'+s+(n?" ("+n+")":"")+'</button>'});
 document.getElementById("tabs").innerHTML=h}
 function rows(){var h="";D[cur].list.forEach(function(c){var v=S[c.id]||0;
 h+='<div class="row"><div class="name">'+esc(c.n)+'<span class="w">'+WL[c.w]+'</span></div>'+
-'<button class="b" aria-pressed="'+(v===1)+'" data-id="'+c.id+'" data-v="1"><i></i>Shaky</button>'+
-'<button class="b zero" aria-pressed="'+(v===2)+'" data-id="'+c.id+'" data-v="2"><i></i>Not studied</button></div>'});
+'<button class="b" aria-pressed="'+(v===1)+'" data-id="'+esc(c.id)+'" data-v="1"><i></i>Shaky</button>'+
+'<button class="b zero" aria-pressed="'+(v===2)+'" data-id="'+esc(c.id)+'" data-v="2"><i></i>Not studied</button></div>'});
 document.getElementById("rows").innerHTML=h}
 function plan(){var all=[];subs.forEach(function(s){D[s].list.forEach(function(c){if(S[c.id])all.push(c)})});
 var o=document.getElementById("out");
@@ -99,10 +101,12 @@ all.forEach(function(c){c.hr=Math.round(c.h*(S[c.id]===1?.5:1)*2)/2;c.sc=WT[c.w]
 all.sort(function(a,b){return WT[b.w]*(S[b.id]===2?1.5:1)-WT[a.w]*(S[a.id]===2?1.5:1)||a.hr-b.hr});
 var tot=all.reduce(function(a,c){return a+c.hr},0),hpd=Math.max(1,+document.getElementById("hpd").value||4),days=Math.ceil(tot/hpd);
 var h='<div class="sum">'+all.length+' chapters · about '+tot+' hours · '+days+' day'+(days>1?"s":"")+' at '+hpd+' h/day</div><ol>';
-all.forEach(function(c){var d=D[c.s],st=S[c.id]===2?"learn from scratch":"quick fix + practice";
+all.forEach(function(c){var d=D[c.s],u=vurl(c),rev=c.k==="r",ns=S[c.id]===2,st=ns?"learn from scratch":"quick fix + practice";
+if(u&&rev&&ns)st+=" · the picked video is revision-level, so start with a full lecture";
+var A=function(t,l,cl){return'<a'+(cl?' class="'+cl+'"':'')+' href="'+t+'" target="_blank" rel="noopener">'+l+'</a>'};
 h+='<li class="item"><div class="t"><span>'+esc(c.n)+'</span><span>'+c.hr+' h</span></div><div class="meta">'+c.s+' · '+WL[c.w]+' · '+st+'</div><div class="links">'+
-'<a href="'+yt(c.n+" JEE "+d.t[0])+'" target="_blank" rel="noopener">'+d.t[0]+' lecture</a>'+
-'<a href="'+yt(c.n+" JEE "+d.t[1])+'" target="_blank" rel="noopener">'+d.t[1]+' lecture</a>'+
+(u?A(u,rev?"Revision video":"Recommended video","pick"):"")+
+((!u||(rev&&ns))?A(yt(c.n+" JEE "+d.t[0]),d.t[0]+" lecture")+A(yt(c.n+" JEE "+d.t[1]),d.t[1]+" lecture"):A(yt(c.n+" JEE lecture"),"More lectures"))+
 '<a href="'+yt(c.n+" JEE Main previous year questions")+'" target="_blank" rel="noopener">Previous-year questions</a>'+
 (c.s==="Chemistry"?'<a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">NCERT text</a>':'')+'</div></li>'});
 h+='</ol><div class="books">';
@@ -114,7 +118,6 @@ if(S[id]===v)delete S[id];else S[id]=v;save();tabs();rows();plan()});
 document.getElementById("hpd").addEventListener("input",plan);
 tabs();rows();plan();
 </script>
-  <script data-goatcounter="https://gratitude13.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://gratitude13.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
